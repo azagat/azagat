@@ -21,7 +21,7 @@ I am an undergraduate junior currently studying computer science at Wellesley Co
 * VR and game gevelopment using the Unity engine 
 * Cybersecurity and cryptography 
 * Web development (just beginning!)
-* Digital electronics - took a class in high school and loved it, now I'm excited to continue learning about it next semester! 
+* Digital electronics - took a class in high school and loved it, now I'm excited to continue learning about it in college! 
 * ...And really anything!
 
 
